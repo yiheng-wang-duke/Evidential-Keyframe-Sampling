@@ -1,0 +1,9 @@
+torch>=2.1
+transformers>=4.40,<5
+numpy
+pandas
+pyarrow
+pillow
+tqdm
+decord
+opencv-python

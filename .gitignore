@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+data/
+results/
+outputs/
+checkpoints/*
+!checkpoints/frame_selector_clip.pth
+*.rank*.json
